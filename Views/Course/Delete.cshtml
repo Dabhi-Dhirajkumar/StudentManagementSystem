@@ -1,0 +1,24 @@
+﻿@model StudentManagementSystem.Models.Course
+
+<h2>Delete Course</h2>
+
+<h4>Are you sure?</h4>
+
+<p><strong>Course:</strong> @Model.CourseName</p>
+
+<p><strong>Department:</strong> @Model.Department.DepartmentName</p>
+
+<form asp-action="Delete" method="post">
+
+    <input asp-for="CourseId" type="hidden" />
+
+    <button class="btn btn-danger">
+        Delete
+    </button>
+
+    <a asp-action="Index"
+       class="btn btn-secondary">
+        Cancel
+    </a>
+
+</form>

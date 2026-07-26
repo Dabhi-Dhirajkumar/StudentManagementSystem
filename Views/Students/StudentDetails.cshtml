@@ -1,0 +1,50 @@
+﻿@model IEnumerable<StudentManagementSystem.ViewModels.StudentDetailsViewModel>
+
+<h2>Student Details</h2>
+
+<table class="table table-bordered">
+
+    <tr>
+
+        <th>ID</th>
+
+        <th>Name</th>
+
+        <th>Email</th>
+
+        <th>Mobile</th>
+
+        <th>Gender</th>
+
+        <th>Address</th>
+
+        <th>Department</th>
+
+        <th>Course</th>
+
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+
+            <td>@item.StudentId</td>
+
+            <td>@item.Name</td>
+
+            <td>@item.Email</td>
+
+            <td>@item.Mobile</td>
+
+            <td>@item.Gender</td>
+
+            <td>@item.Address</td>
+
+            <td>@item.DepartmentName</td>
+
+            <td>@item.CourseName</td>
+
+        </tr>
+    }
+
+</table>

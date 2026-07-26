@@ -1,0 +1,54 @@
+﻿@model StudentManagementSystem.Models.Student
+
+<h2>Create Student</h2>
+
+<form asp-action="Create" method="post">
+
+    <div class="mb-3">
+        <label>Name</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Email</label>
+        <input asp-for="Email" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Mobile</label>
+        <input asp-for="Mobile" class="form-control" />
+    </div>
+
+    <div class="mb-3">
+        <label>Gender</label>
+        <select asp-for="Gender" class="form-control">
+            <option value="">Select Gender</option>
+            <option>Male</option>
+            <option>Female</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label>Address</label>
+        <textarea asp-for="Address" class="form-control"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label>Department</label>
+        <select asp-for="DepartmentId"
+                asp-items="ViewBag.Departments"
+                class="form-control">
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label>Course</label>
+        <select asp-for="CourseId"
+                asp-items="ViewBag.Courses"
+                class="form-control">
+        </select>
+    </div>
+
+    <button class="btn btn-success">Save</button>
+
+</form>

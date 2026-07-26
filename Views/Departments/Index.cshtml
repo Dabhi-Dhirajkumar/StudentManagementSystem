@@ -1,0 +1,51 @@
+﻿@model IEnumerable<StudentManagementSystem.Models.Department>
+
+<h2>Department List</h2>
+
+<a asp-action="Create" class="btn btn-success">
+    Add Department
+</a>
+
+<br />
+<br />
+
+<table class="table table-bordered">
+
+    <tr>
+
+        <th>ID</th>
+
+        <th>Department</th>
+
+        <th>Action</th>
+
+    </tr>
+
+    @foreach (var item in Model)
+    {
+        <tr>
+
+            <td>@item.DepartmentId</td>
+
+            <td>@item.DepartmentName</td>
+
+            <td>
+
+                <a asp-action="Edit"
+                   asp-route-id="@item.DepartmentId"
+                   class="btn btn-warning">
+                    Edit
+                </a>
+
+                <a asp-action="Delete"
+                   asp-route-id="@item.DepartmentId"
+                   class="btn btn-danger">
+                    Delete
+                </a>
+
+            </td>
+
+        </tr>
+    }
+
+</table>
